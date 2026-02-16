@@ -1,0 +1,66 @@
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;   /* Horizontal center */
+    align-items: center;       /* Vertical center */
+}
+
+.container {
+    width: 380px;
+    height: 650px;
+    background: linear-gradient(180deg, #1c1c28, #111);
+    border-radius: 40px;
+    padding: 40px 30px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.4);
+}
+
+.container form {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;   /* 👈 Yeh sab ke beech equal space dega */
+}
+
+
+
+input {
+    width: 100%;
+    height: 55px;
+    border-radius: 16px;
+    border: none;
+    padding: 0 18px;
+    font-size: 15px;
+    font-weight: 400;
+    background-color: #e6e6e6;
+    outline: none;
+}
+
+p {
+    color: white;
+}
+
+button {
+    width: 100%;
+    height: 55px;
+    border-radius: 16px;
+    border: none;
+    font-size: 16px;
+    font-weight: 600;
+    color: white;
+    background: linear-gradient(90deg, #6c63ff, #7b7bff);
+    cursor: pointer;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.logo {
+    font-size: 32px;
+    font-weight: 700;
+}
+
+
